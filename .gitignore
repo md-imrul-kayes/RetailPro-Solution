@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+CopilotIndices/
+
+# Build output
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.cache
+
+# Local database files
+*.mdf
+*.ldf
